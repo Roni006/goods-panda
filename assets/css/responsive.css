@@ -1,0 +1,121 @@
+/*todo:HERO SECTION START */
+@media (max-width: 1010px) {
+  .hero-section .left h1 {
+    font-size: 45px;
+  }
+}
+@media (max-width: 880px) {
+  .hero-section .left h1 {
+    font-size: 30px;
+  }
+}
+@media (max-width: 775px) {
+  .hero-section .row {
+    flex-wrap: wrap;
+    justify-content: center;
+    flex-direction: column-reverse;
+  }
+  .hero-section .left h1 {
+    font-size: 35px;
+  }
+}
+@media (max-width: 475px) {
+  .hero-section .left p {
+    max-width: 380px;
+  }
+  .hero-section .row {
+    padding: 30px 0 30px 0;
+  }
+  .hero-section .left h2 {
+    font-size: 30px;
+  }
+}
+@media (max-width: 375px) {
+  .hero-section .left p {
+    max-width: 300px;
+  }
+  .hero-section .right img {
+    max-width: 280px;
+  }
+  .hero-section .left h1 {
+    font-size: 30px;
+  }
+  .hero-section {
+    padding: 50px 0;
+  }
+}
+/*todo:HERO SECTION START */
+
+/* todo:CATEGORY SECTION START  */
+@media (max-width: 880px) {
+  .category-section .row {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+@media (max-width: 775px) {
+  .category-section {
+    padding: 40px 0 50px 0;
+  }
+}
+
+@media (max-width: 475px) {
+  .category-section .item {
+    width: 300px;
+    padding: 15px 48px;
+  }
+  .category-section {
+    padding: 0px 0 50px 0 !important;
+  }
+}
+/* todo:CATEGORY SECTION START   */
+
+/* todo:show  SECTION START  */
+@media (max-width: 1010px) {
+  .shoe-section .upper-title h3 {
+    text-align: center;
+  }
+}
+@media (max-width: 880px) {
+  .upper-title h3 {
+    margin-bottom: 0;
+  }
+}
+@media (max-width: 475px) {
+  .shoe-section .shoe-item img {
+    width: 250px;
+  }
+  .shoe-section .shoe-item h5 {
+    font-size: 20px;
+  }
+  .shoe-section .row .shoe-item {
+    width: 330px;
+    padding: 18px 18px;
+  }
+  .shoe-section .row {
+    gap: 10px;
+  }
+}
+/* todo:show  SECTION START   */
+
+/* todo:get in touc SECTION START  */
+@media (max-width: 475px) {
+  .getin-touch-section form input {
+    padding: 15px 15px 15px 15px;
+  }
+  .getin-touch-section form button {
+    padding: 17px 20px 17px 20px;
+  }
+  .getin-touch-section .content h4 {
+    font-size: 25px;
+    text-align: center;
+  }
+  .getin-touch-section .main { 
+    padding: 70px 0; 
+}
+.getin-touch-section .content p {
+   width: 170px;
+margin: 0 auto;
+}
+}
+/* todo:get in touc SECTION START   */

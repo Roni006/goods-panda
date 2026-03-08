@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- ! GOOGLE FONT  -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+    <!-- ! Css link  -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <title>Goods Panda</title>
+</head>
+
+<body>
+
+    <!-- TODO:HEADER SECTION START -->
+    <header class="header-section">
+        <div class="container">
+            <div class="row">
+                <div class="left">
+                    <div class="logo">
+                        <a href="index.html">
+                            <img src="assets/img/logo.png" alt="header logo">
+                        </a>
+                    </div>
+                </div>
+                <div class="right">
+                    <div class="icon">
+                        <span>
+                            <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                                width="48" height="48" viewBox="0 0 48 48" fill="none">
+                                <rect width="48" height="48" fill="url(#pattern0_207_50)" />
+                                <defs>
+                                    <pattern id="pattern0_207_50" patternContentUnits="objectBoundingBox" width="1"
+                                        height="1">
+                                        <use xlink:href="#image0_207_50" transform="scale(0.0078125)" />
+                                    </pattern>
+                                    <image id="image0_207_50" width="128" height="128" preserveAspectRatio="none"
+                                        xlink:href="data:image/png;base64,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" />
+                                </defs>
+                            </svg>
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- TODO:HEADER SECTION END -->
+
+    <!-- TODO:HERO SECTION START -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="row">
+                <div class="left">
+                    <h1>Mi LED TV 4A PRO 32</h1>
+                    <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat
+                        duis enim velit
+                        mollit. Exercitation veniam consequat sunt nostrud amet.</p>
+                    <h2>$1289</h2>
+                    <a href="#">BUY NOW</a>
+                </div>
+                <div class="right">
+                    <img src="assets/img/hero-bg.png" alt="mi tv 4a pro 32">
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- TODO:HERO SECTION END -->
+
+    <!-- TODO:CATEFORY SECTION START -->
+    <section class="category-section">
+        <div class="container ">
+            <div class="upper-title">
+                <h3>Categories</h3>
+            </div>
+            <div class="row">
+
+                <div class="item watch">
+                    <h3>Watch</h3>
+                    <img src="assets/cate-img/cate1.png" alt="watch image">
+                </div>
+
+                <div class="item bag">
+                    <h3>Bag</h3>
+                    <img src="assets/cate-img/cate2.png" alt="watch image">
+                </div>
+
+                <div class="item shoe">
+                    <h3>Watch</h3>
+                    <img src="assets/cate-img/cate3.png" alt="watch image">
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- TODO:CATEFORY SECTION END -->
+
+    <!-- TODO:SHOE SECTION START -->
+    <section class="shoe-section">
+        <div class="container">
+            <div class="upper-title">
+                <h3>Shoe</h3>
+            </div>
+            <div class="row">
+
+                <div class="shoe-item">
+                    <img src="assets/shoe-img/shoe1.png" alt="shoe image">
+                    <h5>Reebok Dart Men’s Shoes</h5>
+                    <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.</p>
+                    <h5>$1289</h5>
+                    <a href="#">BUY NOW</a>
+                </div>
+
+                <div class="shoe-item">
+                    <img src="assets/shoe-img/shoe2.png" alt="shoe image">
+                    <h5>Reebok Pump</h5>
+                    <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.</p>
+                    <h5>$799</h5>
+                    <a href="#">BUY NOW</a>
+                </div>
+
+                <div class="shoe-item">
+                    <img src="assets/shoe-img/shoe3.png" alt="shoe image">
+                    <h5>Reebok All Terrain</h5>
+                    <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.</p>
+                    <h5>$699</h5>
+                    <a href="#">BUY NOW</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- TODO:SHOE SECTION END -->
+
+    <!-- TODO:BACKPACK SECTION START -->
+    <section class="shoe-section">
+        <div class="container">
+            <div class="upper-title">
+                <h3>Backpack</h3>
+            </div>
+            <div class="row">
+
+                <div class="shoe-item">
+                    <img src="assets/backpack-img/back1.png" alt="shoe image">
+                    <h5>Ison Backpack</h5>
+                    <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.</p>
+                    <h5>$1289</h5>
+                    <a href="#">BUY NOW</a>
+                </div>
+
+                <div class="shoe-item">
+                    <img src="assets/backpack-img/back2.png" alt="shoe image">
+                    <h5>Biaowang Backpack</h5>
+                    <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.</p>
+                    <h5>$799</h5>
+                    <a href="#">BUY NOW</a>
+                </div>
+
+                <div class="shoe-item">
+                    <img src="assets/backpack-img/back3.png" alt="shoe image">
+                    <h5>Dxyizu WS54 Smartn</h5>
+                    <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.</p>
+                    <h5>$699</h5>
+                    <a href="#">BUY NOW</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- TODO:BACKPACK SECTION END -->
+
+    <!-- TODO:GET IN TOUCH SECTION START -->
+    <section class="getin-touch-section">
+        <div class="container">
+            <div class="main">
+                <div class="content">
+                    <h4>LET'S STAY IN TOUCH</h4>
+                    <p>Get updates on sales specials and more</p> 
+                </div>
+                <div class="contact">
+                    <form action="">
+                        <input type="text" name="" id="" placeholder="Enter your Email...">
+                        <button>Send</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- TODO:GET IN TOUCH SECTION END -->
+
+</body>
+
+</html>
